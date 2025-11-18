@@ -1,0 +1,21 @@
+{
+  "name": "test1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest --forceExit",
+    "setup": "npm install --legacy-peer-deps"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@axe-core/puppeteer": "^4.11.0",
+    "jest": "^30.2.0",
+    "puppeteer": "^24.25.0"
+  },
+  "devDependencies": {
+    "jest-image-snapshot": "^6.5.1"
+  }
+}
